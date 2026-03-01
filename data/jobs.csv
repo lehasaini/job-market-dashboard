@@ -1,0 +1,501 @@
+Role,Location,Experience,Salary,Skill
+Data Analyst,Remote,Mid,1535015,Python
+Data Analyst,Hyderabad,Senior,419816,Excel
+Data Scientist,Remote,Entry,1589306,Machine Learning
+Business Analyst,Hyderabad,Senior,1117755,Machine Learning
+Python Developer,Hyderabad,Mid,2207653,Power BI
+Data Analyst,Hyderabad,Mid,2100370,Statistics
+Data Analyst,Hyderabad,Entry,1641329,Excel
+Data Analyst,Bangalore,Senior,958765,Machine Learning
+Data Analyst,Remote,Mid,522958,Power BI
+Data Analyst,Remote,Entry,400080,SQL
+Data Scientist,Hyderabad,Entry,2144202,Machine Learning
+Python Developer,Remote,Entry,1902199,SQL
+Business Analyst,Remote,Senior,1283369,Statistics
+Data Analyst,Delhi,Senior,1955464,Machine Learning
+Python Developer,Hyderabad,Mid,764066,Excel
+Data Scientist,Remote,Entry,607002,Python
+Machine Learning Engineer,Mumbai,Senior,557259,Statistics
+Data Scientist,Hyderabad,Mid,2065929,Excel
+Python Developer,Bangalore,Entry,1112105,Power BI
+Python Developer,Delhi,Senior,1337820,Excel
+Data Analyst,Delhi,Entry,1701279,Power BI
+Python Developer,Mumbai,Mid,1954125,Python
+Python Developer,Delhi,Entry,2056843,Power BI
+Business Analyst,Remote,Mid,852063,SQL
+Data Analyst,Bangalore,Mid,1161107,Tableau
+Machine Learning Engineer,Hyderabad,Senior,803601,Machine Learning
+Machine Learning Engineer,Remote,Senior,496935,Machine Learning
+Python Developer,Remote,Mid,1949965,Machine Learning
+Data Scientist,Delhi,Senior,1664519,Tableau
+Business Analyst,Delhi,Mid,1544422,Power BI
+Data Analyst,Bangalore,Mid,1601354,Tableau
+Machine Learning Engineer,Remote,Entry,523143,Excel
+Machine Learning Engineer,Delhi,Mid,1758563,Statistics
+Python Developer,Bangalore,Entry,2350934,Python
+Data Analyst,Bangalore,Senior,2273184,Python
+Machine Learning Engineer,Remote,Mid,2355723,Tableau
+Business Analyst,Delhi,Mid,2246982,Power BI
+Python Developer,Remote,Mid,2284777,SQL
+Data Analyst,Bangalore,Senior,1473744,Python
+Business Analyst,Bangalore,Mid,1735338,Excel
+Python Developer,Mumbai,Mid,893725,Python
+Python Developer,Delhi,Senior,770837,SQL
+Python Developer,Hyderabad,Mid,1945160,Statistics
+Python Developer,Bangalore,Mid,1560963,Tableau
+Business Analyst,Bangalore,Senior,927938,Machine Learning
+Data Analyst,Mumbai,Entry,1289550,Power BI
+Data Analyst,Bangalore,Senior,1891244,SQL
+Data Scientist,Hyderabad,Mid,1163525,Python
+Data Analyst,Remote,Senior,1046454,Power BI
+Data Analyst,Mumbai,Mid,595194,Tableau
+Data Scientist,Bangalore,Entry,1373065,Tableau
+Machine Learning Engineer,Bangalore,Senior,787407,Machine Learning
+Data Analyst,Delhi,Senior,1474645,Tableau
+Business Analyst,Hyderabad,Mid,2310930,Machine Learning
+Data Scientist,Remote,Senior,1069617,Machine Learning
+Data Scientist,Bangalore,Senior,626949,Power BI
+Business Analyst,Delhi,Senior,1016073,Statistics
+Python Developer,Remote,Senior,2061141,Machine Learning
+Machine Learning Engineer,Delhi,Senior,1937397,Statistics
+Python Developer,Remote,Senior,763479,Excel
+Machine Learning Engineer,Bangalore,Senior,725148,Python
+Machine Learning Engineer,Mumbai,Mid,1425081,SQL
+Data Analyst,Delhi,Entry,2452812,Machine Learning
+Data Scientist,Mumbai,Mid,458173,Excel
+Data Analyst,Remote,Mid,748922,Python
+Data Analyst,Bangalore,Entry,992363,SQL
+Data Scientist,Remote,Mid,1194308,Tableau
+Python Developer,Mumbai,Entry,2482243,Python
+Business Analyst,Delhi,Mid,2348448,Python
+Python Developer,Hyderabad,Mid,1848527,Python
+Data Analyst,Remote,Senior,1671825,Excel
+Data Scientist,Mumbai,Mid,1710429,Tableau
+Data Scientist,Delhi,Mid,559631,Statistics
+Business Analyst,Delhi,Senior,1366494,Statistics
+Python Developer,Delhi,Senior,818901,Python
+Business Analyst,Delhi,Entry,1784989,Python
+Python Developer,Mumbai,Entry,1610200,Tableau
+Machine Learning Engineer,Mumbai,Entry,704429,Power BI
+Python Developer,Remote,Entry,2075975,Tableau
+Business Analyst,Bangalore,Mid,919775,Machine Learning
+Data Analyst,Delhi,Entry,1105468,Machine Learning
+Data Scientist,Delhi,Mid,1775361,Tableau
+Python Developer,Remote,Entry,990609,Tableau
+Business Analyst,Mumbai,Entry,957196,SQL
+Python Developer,Hyderabad,Mid,1331602,Power BI
+Python Developer,Hyderabad,Senior,1743864,Machine Learning
+Data Scientist,Delhi,Senior,2093194,Statistics
+Data Scientist,Bangalore,Entry,1918739,Python
+Machine Learning Engineer,Hyderabad,Senior,2014966,Power BI
+Business Analyst,Delhi,Senior,1226531,Tableau
+Data Analyst,Bangalore,Entry,619903,Python
+Python Developer,Hyderabad,Senior,1616213,Power BI
+Machine Learning Engineer,Delhi,Entry,1403596,SQL
+Data Scientist,Hyderabad,Mid,2397282,Statistics
+Data Analyst,Mumbai,Senior,596860,Power BI
+Data Analyst,Delhi,Entry,1611550,Power BI
+Data Scientist,Bangalore,Entry,1877890,SQL
+Data Analyst,Bangalore,Mid,1051047,Python
+Business Analyst,Delhi,Senior,534089,Statistics
+Data Analyst,Remote,Senior,511967,Tableau
+Data Scientist,Delhi,Entry,875607,Statistics
+Python Developer,Bangalore,Mid,1046359,Statistics
+Business Analyst,Delhi,Entry,1860280,Tableau
+Python Developer,Hyderabad,Senior,1669928,Tableau
+Python Developer,Delhi,Mid,775966,SQL
+Data Analyst,Delhi,Senior,1125862,Machine Learning
+Data Scientist,Mumbai,Senior,1208844,Python
+Business Analyst,Delhi,Senior,2239636,Tableau
+Python Developer,Mumbai,Senior,2372630,Machine Learning
+Data Analyst,Remote,Senior,1899061,SQL
+Business Analyst,Bangalore,Mid,2003049,Statistics
+Business Analyst,Mumbai,Mid,1657271,Excel
+Data Analyst,Bangalore,Mid,1404080,Python
+Data Scientist,Delhi,Entry,1214760,Tableau
+Business Analyst,Remote,Senior,961230,SQL
+Data Scientist,Bangalore,Mid,1380695,Statistics
+Data Scientist,Bangalore,Mid,1831956,Tableau
+Business Analyst,Mumbai,Entry,761519,Machine Learning
+Python Developer,Mumbai,Mid,2332722,Excel
+Data Scientist,Hyderabad,Mid,2357031,Python
+Data Analyst,Mumbai,Entry,2413792,Power BI
+Python Developer,Bangalore,Entry,2161435,Excel
+Data Analyst,Remote,Senior,975125,SQL
+Machine Learning Engineer,Mumbai,Mid,1133418,Excel
+Python Developer,Remote,Entry,516772,Power BI
+Python Developer,Hyderabad,Entry,971993,Machine Learning
+Data Analyst,Remote,Senior,1103157,Excel
+Machine Learning Engineer,Hyderabad,Senior,908300,Statistics
+Data Analyst,Remote,Senior,2235868,Power BI
+Machine Learning Engineer,Hyderabad,Entry,1911286,Tableau
+Machine Learning Engineer,Bangalore,Senior,2128959,Tableau
+Data Analyst,Mumbai,Entry,2184375,Power BI
+Data Analyst,Delhi,Mid,1487519,SQL
+Business Analyst,Delhi,Mid,2248443,SQL
+Python Developer,Hyderabad,Mid,893873,SQL
+Python Developer,Delhi,Entry,984242,Machine Learning
+Data Scientist,Delhi,Entry,452927,Machine Learning
+Python Developer,Remote,Entry,1072243,SQL
+Business Analyst,Bangalore,Entry,726580,SQL
+Data Analyst,Bangalore,Entry,843105,Machine Learning
+Data Scientist,Bangalore,Senior,1198551,Statistics
+Data Analyst,Bangalore,Mid,872280,Python
+Machine Learning Engineer,Mumbai,Senior,1087805,Statistics
+Machine Learning Engineer,Mumbai,Entry,542855,Tableau
+Python Developer,Mumbai,Entry,1400238,Power BI
+Python Developer,Hyderabad,Mid,1402455,Python
+Data Scientist,Bangalore,Mid,1532415,Tableau
+Data Scientist,Remote,Mid,780170,SQL
+Python Developer,Mumbai,Mid,2388326,Excel
+Machine Learning Engineer,Delhi,Senior,1320230,Python
+Data Scientist,Delhi,Entry,1004362,Python
+Machine Learning Engineer,Hyderabad,Senior,497753,Machine Learning
+Python Developer,Remote,Entry,1441527,Statistics
+Data Scientist,Hyderabad,Senior,1689349,Machine Learning
+Data Scientist,Mumbai,Mid,2398483,SQL
+Business Analyst,Hyderabad,Entry,741357,Tableau
+Machine Learning Engineer,Mumbai,Mid,2101686,Python
+Data Scientist,Mumbai,Entry,708726,Machine Learning
+Business Analyst,Hyderabad,Senior,848956,Statistics
+Machine Learning Engineer,Mumbai,Senior,2219744,Power BI
+Python Developer,Mumbai,Entry,1476674,Excel
+Machine Learning Engineer,Hyderabad,Senior,479486,SQL
+Data Analyst,Remote,Mid,1428401,Statistics
+Python Developer,Bangalore,Entry,1658857,Power BI
+Data Analyst,Mumbai,Senior,1819612,Power BI
+Data Analyst,Remote,Mid,753767,SQL
+Python Developer,Mumbai,Mid,2431466,SQL
+Machine Learning Engineer,Bangalore,Senior,1553018,Statistics
+Machine Learning Engineer,Hyderabad,Entry,871247,SQL
+Machine Learning Engineer,Remote,Entry,1369794,Statistics
+Data Analyst,Delhi,Mid,505994,Power BI
+Machine Learning Engineer,Delhi,Entry,2228582,Machine Learning
+Python Developer,Mumbai,Mid,450030,SQL
+Python Developer,Hyderabad,Entry,2385986,Power BI
+Data Scientist,Hyderabad,Mid,582887,Python
+Data Analyst,Bangalore,Entry,1785759,SQL
+Python Developer,Delhi,Mid,434463,Power BI
+Python Developer,Delhi,Mid,2333338,Excel
+Business Analyst,Hyderabad,Entry,656121,Statistics
+Data Scientist,Remote,Senior,527069,Power BI
+Machine Learning Engineer,Delhi,Senior,1314357,SQL
+Machine Learning Engineer,Delhi,Senior,1148627,Python
+Data Analyst,Remote,Mid,974979,SQL
+Data Analyst,Delhi,Senior,1464512,Excel
+Data Scientist,Delhi,Entry,1745018,Python
+Data Scientist,Mumbai,Mid,2456498,Tableau
+Python Developer,Delhi,Entry,1711213,Power BI
+Machine Learning Engineer,Delhi,Senior,1931719,Machine Learning
+Data Scientist,Remote,Entry,2121403,Tableau
+Data Scientist,Remote,Senior,1924315,Statistics
+Python Developer,Bangalore,Senior,1842137,Excel
+Data Analyst,Hyderabad,Mid,919473,Tableau
+Python Developer,Bangalore,Entry,1365108,Statistics
+Business Analyst,Remote,Senior,1573399,Python
+Business Analyst,Hyderabad,Entry,1024449,Machine Learning
+Data Analyst,Hyderabad,Senior,1993993,SQL
+Machine Learning Engineer,Delhi,Entry,2257180,Machine Learning
+Python Developer,Delhi,Senior,1078402,Power BI
+Data Analyst,Remote,Mid,1874694,Power BI
+Machine Learning Engineer,Mumbai,Entry,2485525,Excel
+Python Developer,Mumbai,Mid,919716,Statistics
+Data Scientist,Remote,Mid,1761167,Power BI
+Machine Learning Engineer,Remote,Entry,558529,Machine Learning
+Machine Learning Engineer,Remote,Mid,1082960,SQL
+Machine Learning Engineer,Remote,Senior,869750,Machine Learning
+Business Analyst,Mumbai,Senior,1297813,Tableau
+Machine Learning Engineer,Delhi,Entry,550107,Python
+Python Developer,Delhi,Entry,424922,Statistics
+Data Analyst,Mumbai,Senior,2455633,SQL
+Python Developer,Bangalore,Entry,534258,Statistics
+Data Analyst,Delhi,Senior,1061150,Python
+Machine Learning Engineer,Bangalore,Mid,2375591,SQL
+Machine Learning Engineer,Hyderabad,Senior,1613494,Power BI
+Machine Learning Engineer,Mumbai,Entry,1975505,Power BI
+Python Developer,Bangalore,Entry,1470179,Python
+Data Scientist,Delhi,Entry,558764,Statistics
+Business Analyst,Remote,Mid,1370946,Excel
+Data Analyst,Bangalore,Senior,665037,Power BI
+Python Developer,Remote,Entry,1482958,Tableau
+Business Analyst,Delhi,Mid,1214413,Tableau
+Data Scientist,Mumbai,Entry,1554145,Tableau
+Data Scientist,Remote,Entry,2094168,Machine Learning
+Business Analyst,Mumbai,Entry,484326,SQL
+Business Analyst,Mumbai,Senior,1820193,Statistics
+Business Analyst,Mumbai,Senior,669643,Tableau
+Data Scientist,Bangalore,Senior,2268783,Power BI
+Python Developer,Mumbai,Entry,1557507,SQL
+Business Analyst,Delhi,Mid,1887062,Power BI
+Data Analyst,Mumbai,Mid,2477968,Excel
+Data Scientist,Mumbai,Mid,1383007,Statistics
+Business Analyst,Mumbai,Senior,555351,Machine Learning
+Python Developer,Delhi,Senior,744577,SQL
+Business Analyst,Remote,Entry,1157443,Python
+Business Analyst,Hyderabad,Entry,582100,Power BI
+Data Analyst,Hyderabad,Senior,2359574,Power BI
+Python Developer,Hyderabad,Entry,1410223,Tableau
+Data Analyst,Hyderabad,Mid,2398280,Statistics
+Data Analyst,Bangalore,Entry,2013239,Power BI
+Machine Learning Engineer,Remote,Mid,1704737,Statistics
+Data Scientist,Mumbai,Mid,1609739,Excel
+Data Scientist,Bangalore,Entry,2165340,Excel
+Data Scientist,Delhi,Mid,417479,Statistics
+Business Analyst,Delhi,Entry,742849,Excel
+Business Analyst,Hyderabad,Mid,1560878,Tableau
+Python Developer,Bangalore,Entry,1008723,Python
+Data Analyst,Hyderabad,Mid,2405585,Python
+Python Developer,Mumbai,Entry,1106239,Excel
+Python Developer,Bangalore,Senior,2302676,SQL
+Data Scientist,Bangalore,Senior,1925671,Excel
+Business Analyst,Remote,Mid,2371522,Python
+Data Scientist,Remote,Mid,1981995,Tableau
+Business Analyst,Remote,Mid,1995557,Power BI
+Data Analyst,Mumbai,Entry,2107291,SQL
+Data Analyst,Mumbai,Senior,564662,SQL
+Machine Learning Engineer,Remote,Mid,1244681,Power BI
+Business Analyst,Bangalore,Senior,1185758,Power BI
+Machine Learning Engineer,Bangalore,Senior,1239647,Power BI
+Business Analyst,Bangalore,Entry,1699758,Tableau
+Data Analyst,Bangalore,Senior,593270,Statistics
+Business Analyst,Mumbai,Senior,2126268,Power BI
+Data Analyst,Delhi,Mid,2343388,SQL
+Python Developer,Delhi,Mid,958112,Tableau
+Machine Learning Engineer,Mumbai,Mid,2135549,Statistics
+Business Analyst,Delhi,Entry,2291651,Python
+Business Analyst,Mumbai,Senior,2158260,Excel
+Machine Learning Engineer,Bangalore,Senior,2069885,SQL
+Data Scientist,Bangalore,Entry,716906,SQL
+Python Developer,Delhi,Senior,897592,Excel
+Python Developer,Remote,Senior,620292,SQL
+Data Scientist,Remote,Mid,1233830,Statistics
+Data Scientist,Remote,Senior,962173,Power BI
+Data Analyst,Remote,Mid,1572457,Statistics
+Machine Learning Engineer,Delhi,Entry,952669,Power BI
+Data Scientist,Bangalore,Senior,609597,Python
+Python Developer,Bangalore,Entry,579343,Statistics
+Data Analyst,Hyderabad,Mid,1613780,Power BI
+Python Developer,Delhi,Mid,2116929,SQL
+Data Analyst,Bangalore,Senior,1427263,Python
+Python Developer,Remote,Mid,2146854,Power BI
+Business Analyst,Hyderabad,Senior,2476881,Excel
+Python Developer,Hyderabad,Entry,1184446,Tableau
+Machine Learning Engineer,Mumbai,Entry,719421,Machine Learning
+Data Analyst,Hyderabad,Mid,1502658,Power BI
+Python Developer,Hyderabad,Senior,622606,SQL
+Data Analyst,Hyderabad,Senior,2266456,Python
+Python Developer,Hyderabad,Mid,2382972,SQL
+Business Analyst,Remote,Senior,637555,Statistics
+Machine Learning Engineer,Mumbai,Entry,950263,SQL
+Python Developer,Mumbai,Senior,1262787,Tableau
+Data Analyst,Delhi,Mid,1141562,Tableau
+Data Scientist,Hyderabad,Senior,1711892,Statistics
+Python Developer,Bangalore,Mid,1860560,Power BI
+Machine Learning Engineer,Remote,Senior,1139643,Excel
+Python Developer,Delhi,Mid,2145842,Excel
+Machine Learning Engineer,Delhi,Senior,893669,Statistics
+Data Scientist,Delhi,Entry,1075204,Machine Learning
+Data Analyst,Hyderabad,Senior,719868,SQL
+Data Analyst,Hyderabad,Senior,1659480,Statistics
+Data Analyst,Delhi,Senior,2046810,Machine Learning
+Machine Learning Engineer,Remote,Senior,1525250,Python
+Machine Learning Engineer,Bangalore,Entry,1500318,Statistics
+Business Analyst,Bangalore,Mid,670114,Power BI
+Business Analyst,Bangalore,Mid,775204,Excel
+Machine Learning Engineer,Mumbai,Mid,823833,SQL
+Business Analyst,Delhi,Senior,699331,Python
+Python Developer,Hyderabad,Entry,2426634,Machine Learning
+Python Developer,Remote,Entry,1168338,Statistics
+Python Developer,Bangalore,Senior,2384258,Statistics
+Business Analyst,Delhi,Senior,2463256,Power BI
+Data Scientist,Hyderabad,Senior,1481789,Tableau
+Business Analyst,Bangalore,Mid,1518525,Tableau
+Business Analyst,Mumbai,Entry,1456365,SQL
+Data Scientist,Bangalore,Senior,603499,Python
+Data Scientist,Hyderabad,Senior,1075450,Python
+Python Developer,Mumbai,Entry,2243424,Machine Learning
+Data Scientist,Remote,Mid,1219968,Statistics
+Machine Learning Engineer,Remote,Entry,2423923,Python
+Data Scientist,Remote,Mid,611962,SQL
+Business Analyst,Hyderabad,Entry,520447,Power BI
+Data Scientist,Delhi,Senior,832614,Machine Learning
+Business Analyst,Bangalore,Senior,2094091,Excel
+Machine Learning Engineer,Hyderabad,Mid,1053621,Statistics
+Machine Learning Engineer,Remote,Mid,889865,Statistics
+Data Analyst,Mumbai,Mid,559771,Machine Learning
+Machine Learning Engineer,Delhi,Entry,1336103,Excel
+Machine Learning Engineer,Remote,Senior,1142749,Statistics
+Data Scientist,Delhi,Mid,652002,Power BI
+Machine Learning Engineer,Mumbai,Senior,2490070,Tableau
+Data Analyst,Bangalore,Senior,1227367,Statistics
+Data Scientist,Bangalore,Entry,2371663,SQL
+Python Developer,Mumbai,Mid,796286,Statistics
+Python Developer,Delhi,Entry,1827169,Statistics
+Business Analyst,Mumbai,Entry,476784,Tableau
+Data Analyst,Bangalore,Entry,1586760,SQL
+Python Developer,Bangalore,Entry,1425125,Excel
+Business Analyst,Bangalore,Entry,2088934,Python
+Machine Learning Engineer,Remote,Mid,1987285,Tableau
+Business Analyst,Hyderabad,Entry,1923356,Excel
+Data Analyst,Remote,Mid,976323,Machine Learning
+Machine Learning Engineer,Bangalore,Senior,2457046,Python
+Python Developer,Mumbai,Senior,891734,Machine Learning
+Business Analyst,Mumbai,Entry,525678,Python
+Machine Learning Engineer,Remote,Entry,1017511,Tableau
+Data Analyst,Mumbai,Mid,782149,SQL
+Machine Learning Engineer,Hyderabad,Mid,1391396,Machine Learning
+Machine Learning Engineer,Remote,Entry,1401915,Power BI
+Data Analyst,Delhi,Mid,2025661,Power BI
+Python Developer,Hyderabad,Senior,1606581,Machine Learning
+Data Scientist,Hyderabad,Entry,1189581,SQL
+Data Analyst,Bangalore,Entry,2460915,Statistics
+Data Analyst,Mumbai,Senior,2161643,Machine Learning
+Machine Learning Engineer,Delhi,Mid,2058688,SQL
+Python Developer,Delhi,Entry,1514785,Excel
+Business Analyst,Hyderabad,Senior,1638181,Excel
+Data Scientist,Mumbai,Entry,1359411,Machine Learning
+Business Analyst,Delhi,Entry,2221198,Statistics
+Machine Learning Engineer,Hyderabad,Entry,1200214,SQL
+Data Scientist,Bangalore,Senior,1578172,SQL
+Data Analyst,Mumbai,Mid,459676,Excel
+Data Scientist,Hyderabad,Mid,2265220,SQL
+Machine Learning Engineer,Remote,Senior,1648614,Tableau
+Machine Learning Engineer,Delhi,Senior,2495231,Power BI
+Data Scientist,Mumbai,Mid,1525478,Excel
+Python Developer,Mumbai,Mid,1473873,SQL
+Machine Learning Engineer,Hyderabad,Mid,930683,Statistics
+Business Analyst,Remote,Senior,869450,Statistics
+Machine Learning Engineer,Mumbai,Senior,643175,Excel
+Machine Learning Engineer,Hyderabad,Senior,460227,Tableau
+Data Scientist,Remote,Senior,1773411,Power BI
+Business Analyst,Hyderabad,Entry,941779,Power BI
+Business Analyst,Remote,Entry,626340,Tableau
+Data Analyst,Bangalore,Senior,1612923,Machine Learning
+Data Scientist,Delhi,Mid,1168834,Power BI
+Business Analyst,Remote,Entry,1442959,Machine Learning
+Python Developer,Remote,Senior,1842280,SQL
+Python Developer,Delhi,Mid,1707547,Excel
+Data Scientist,Hyderabad,Senior,2236467,Tableau
+Machine Learning Engineer,Hyderabad,Mid,872501,Excel
+Business Analyst,Remote,Entry,2209271,Power BI
+Data Scientist,Hyderabad,Mid,1018388,Power BI
+Data Analyst,Mumbai,Senior,816212,Tableau
+Business Analyst,Delhi,Mid,1784168,Power BI
+Business Analyst,Delhi,Entry,441561,Machine Learning
+Machine Learning Engineer,Mumbai,Senior,1436396,Statistics
+Python Developer,Remote,Entry,1001871,Machine Learning
+Python Developer,Hyderabad,Senior,2134647,Tableau
+Python Developer,Bangalore,Entry,1716798,Machine Learning
+Data Scientist,Mumbai,Entry,625431,Machine Learning
+Machine Learning Engineer,Remote,Entry,2277203,Power BI
+Machine Learning Engineer,Bangalore,Entry,1652215,Statistics
+Data Analyst,Bangalore,Mid,2202696,Statistics
+Data Scientist,Delhi,Entry,705644,Tableau
+Data Scientist,Mumbai,Entry,1328756,Excel
+Data Scientist,Mumbai,Entry,963706,SQL
+Machine Learning Engineer,Mumbai,Entry,2101502,SQL
+Machine Learning Engineer,Remote,Senior,1058948,Power BI
+Data Scientist,Mumbai,Entry,1679952,Python
+Python Developer,Hyderabad,Mid,491643,Machine Learning
+Data Scientist,Bangalore,Mid,699836,Statistics
+Machine Learning Engineer,Delhi,Senior,1953684,Power BI
+Python Developer,Mumbai,Senior,820695,Python
+Data Analyst,Delhi,Entry,1691049,Power BI
+Data Analyst,Delhi,Senior,2304345,Tableau
+Data Analyst,Delhi,Senior,2028638,Statistics
+Machine Learning Engineer,Delhi,Senior,1087107,Statistics
+Data Scientist,Hyderabad,Mid,786951,Excel
+Data Scientist,Bangalore,Entry,2374491,Statistics
+Machine Learning Engineer,Delhi,Entry,1196726,Power BI
+Data Scientist,Mumbai,Senior,2074650,Statistics
+Data Scientist,Delhi,Entry,861858,Python
+Data Analyst,Remote,Mid,1972532,Excel
+Data Analyst,Mumbai,Entry,2455741,Python
+Python Developer,Mumbai,Senior,731428,Excel
+Business Analyst,Hyderabad,Mid,1802385,Tableau
+Data Scientist,Hyderabad,Mid,2363688,Statistics
+Data Scientist,Delhi,Senior,1443366,Machine Learning
+Python Developer,Remote,Entry,2465334,Power BI
+Python Developer,Remote,Senior,749735,Machine Learning
+Data Analyst,Remote,Senior,778797,Statistics
+Python Developer,Mumbai,Mid,1953479,Excel
+Data Scientist,Remote,Entry,1339627,Statistics
+Business Analyst,Bangalore,Entry,535272,Machine Learning
+Python Developer,Hyderabad,Senior,2317769,SQL
+Python Developer,Mumbai,Senior,1789594,SQL
+Business Analyst,Hyderabad,Senior,1473737,SQL
+Data Analyst,Mumbai,Senior,887348,Tableau
+Python Developer,Mumbai,Entry,1687149,Python
+Business Analyst,Hyderabad,Mid,1907625,Excel
+Machine Learning Engineer,Bangalore,Entry,1802357,SQL
+Data Analyst,Remote,Mid,1179857,Machine Learning
+Data Scientist,Remote,Mid,604373,Statistics
+Data Analyst,Delhi,Senior,1315813,Machine Learning
+Python Developer,Hyderabad,Mid,1907297,Statistics
+Data Scientist,Delhi,Senior,2181560,SQL
+Data Analyst,Remote,Entry,2067153,Power BI
+Business Analyst,Mumbai,Mid,1266405,Python
+Python Developer,Mumbai,Mid,1821119,SQL
+Data Scientist,Hyderabad,Senior,2180394,Machine Learning
+Machine Learning Engineer,Bangalore,Mid,651448,Power BI
+Business Analyst,Remote,Entry,2004178,Excel
+Data Scientist,Delhi,Senior,836850,Python
+Python Developer,Mumbai,Entry,2463187,Power BI
+Machine Learning Engineer,Remote,Senior,1361180,Statistics
+Business Analyst,Hyderabad,Entry,1550312,SQL
+Business Analyst,Mumbai,Entry,2204564,SQL
+Business Analyst,Hyderabad,Mid,1160493,Power BI
+Python Developer,Hyderabad,Senior,1279760,Python
+Machine Learning Engineer,Remote,Mid,679436,Power BI
+Business Analyst,Hyderabad,Mid,1208095,Python
+Data Scientist,Delhi,Senior,1754338,Power BI
+Data Analyst,Hyderabad,Mid,2481489,Python
+Data Scientist,Delhi,Mid,1566570,Tableau
+Data Scientist,Hyderabad,Entry,1243558,Tableau
+Data Analyst,Remote,Entry,1436210,Excel
+Business Analyst,Delhi,Mid,1656244,Tableau
+Business Analyst,Delhi,Mid,2147395,Python
+Business Analyst,Delhi,Senior,1109995,Statistics
+Data Scientist,Bangalore,Entry,1270038,Excel
+Python Developer,Mumbai,Mid,2118157,Tableau
+Python Developer,Mumbai,Mid,1984065,Statistics
+Data Scientist,Remote,Mid,663003,Excel
+Business Analyst,Delhi,Entry,838877,Statistics
+Python Developer,Bangalore,Senior,2075211,Power BI
+Machine Learning Engineer,Remote,Senior,1650848,Python
+Business Analyst,Hyderabad,Entry,1466364,SQL
+Data Analyst,Remote,Senior,803536,Statistics
+Machine Learning Engineer,Hyderabad,Mid,1723130,Python
+Machine Learning Engineer,Hyderabad,Senior,1866869,Python
+Python Developer,Delhi,Mid,1759688,Tableau
+Python Developer,Bangalore,Entry,2368885,Machine Learning
+Python Developer,Bangalore,Mid,1613841,Machine Learning
+Business Analyst,Hyderabad,Entry,1631539,Tableau
+Data Scientist,Mumbai,Mid,658813,SQL
+Data Scientist,Mumbai,Mid,2330021,Power BI
+Business Analyst,Hyderabad,Entry,2406817,Tableau
+Data Scientist,Mumbai,Senior,1849782,Statistics
+Data Analyst,Bangalore,Entry,712620,Power BI
+Python Developer,Mumbai,Entry,1351614,Machine Learning
+Data Scientist,Hyderabad,Entry,1000823,SQL
+Python Developer,Remote,Mid,636343,Tableau
+Data Analyst,Bangalore,Senior,1997940,Excel
+Data Analyst,Delhi,Senior,1338525,Statistics
+Machine Learning Engineer,Hyderabad,Mid,955678,Python
+Data Analyst,Bangalore,Senior,2155242,Tableau
+Data Analyst,Mumbai,Entry,734625,SQL
+Data Analyst,Hyderabad,Senior,2205931,SQL
+Python Developer,Remote,Senior,416959,SQL
+Python Developer,Mumbai,Mid,536034,Python
+Machine Learning Engineer,Delhi,Entry,1756280,Python
+Python Developer,Hyderabad,Entry,1985938,Excel
+Data Analyst,Delhi,Entry,1036343,Tableau
+Data Scientist,Mumbai,Entry,1471939,Machine Learning
+Python Developer,Remote,Mid,528090,Machine Learning
+Machine Learning Engineer,Mumbai,Mid,2190040,Statistics
+Business Analyst,Hyderabad,Entry,2244924,Python
+Business Analyst,Hyderabad,Entry,1999560,Python
+Machine Learning Engineer,Remote,Senior,1268324,SQL
+Data Scientist,Hyderabad,Entry,852207,Python
+Python Developer,Mumbai,Entry,1552218,Statistics
+Data Analyst,Delhi,Senior,2348548,Excel
